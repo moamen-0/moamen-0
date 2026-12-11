@@ -10,77 +10,86 @@
 
 ## About Me
 
-Backend Software Engineer focused on building **production-grade enterprise and financial systems** using **ASP.NET Core and SQL Server**.
+I'm a **Backend .NET Engineer** focused on building production-grade backend systems, financial applications, and distributed services using **C#, ASP.NET Core, and SQL Server**.
 
-- 💳 Currently building backend services for **financial systems and mobile applications** at Premium Card
-- 🔐 Implemented the backend integration behind the **first in-app payment feature** in the Premium Card mobile application
-- 🔄 Experienced with **distributed payment workflows**, including request mapping, validation, secure request signing, and asynchronous payment status handling via **RabbitMQ**
-- 🏗️ Previously built and maintained a **.NET Core CRM/ERP system serving 200+ pharmaceutical organizations**
-- 🔧 Open-source contributor to **Orchard Core**, an ASP.NET Core CMS framework
-- 💻 Freelance .NET Developer delivering REST APIs handling **500+ daily requests**
-- 🎓 B.Sc. in Computer Science from October 6 University — Graduation Project: **A+**
-- 🧠 Solved **500+ problems** on Codeforces & LeetCode through advanced competitive programming training
+- 💳 Building backend services for financial and BNPL systems at **Premium Card**.
+- 🔗 Worked on payment integrations, including the first in-app payment feature for the Premium Card mobile application.
+- 📨 Built asynchronous webhook processing with **RabbitMQ**, configurable retries, and dead-letter handling.
+- 🔐 Developed centralized authentication using **OpenIddict, OpenID Connect, and PKCE**.
+- 📊 Contributed to internal FRA verification workflows supporting **500+ daily users**.
+- 🏢 Previously worked on a .NET CRM/ERP platform serving **200+ pharmaceutical organizations**.
+- 🌍 Open-source contributor to **RabbitMQ .NET Client** and **Orchard Core**, with an issue reported to **.NET Runtime**.
+- 🧠 Solved **500+ problems** on Codeforces and LeetCode.
 
 ---
 
-## Tech Stack
+## Technical Skills
 
-### Languages
+**Languages**
 
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square\&logo=csharp\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-### Backend
+**Backend & Architecture**
 
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
-![.NET MVC](https://img.shields.io/badge/.NET%20MVC-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
-![Web API](https://img.shields.io/badge/Web%20API-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square\&logo=rabbitmq\&logoColor=white)
-![Hangfire](https://img.shields.io/badge/Hangfire-darkblue?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![OpenIddict](https://img.shields.io/badge/OpenIddict-512BD4?style=flat-square)
+![Hangfire](https://img.shields.io/badge/Hangfire-2C3E50?style=flat-square)
 ![Serilog](https://img.shields.io/badge/Serilog-2F2F2F?style=flat-square)
 
-### Databases & Caching
+**Databases & Caching**
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square\&logo=postgresql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square\&logo=redis\&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-### DevOps & Tools
+**DevOps & Testing**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square\&logo=googlecloud\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-
-### Testing & Frontend
-
-![xUnit](https://img.shields.io/badge/xUnit-darkgreen?style=flat-square)
-![Moq](https://img.shields.io/badge/Moq-gray?style=flat-square)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square\&logo=angular\&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square\&logo=bootstrap\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-5C2D91?style=flat-square)
+![Moq](https://img.shields.io/badge/Moq-555555?style=flat-square)
 
 ---
 
 
 ## Open Source Contributions
 
-### [Orchard Core](https://github.com/OrchardCMS/OrchardCore)
+I enjoy investigating framework-level issues, understanding unfamiliar codebases, and contributing fixes to projects used by other developers.
 
-ASP.NET Core CMS Framework
+### RabbitMQ .NET Client
 
-| Contribution                                                                                                                 | Status                                                                                             |
-| ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| [🔧 Fixed Azure Blob & AWS S3 file store path normalization](https://github.com/OrchardCMS/OrchardCore/pull/18683)           | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square\&logo=git\&logoColor=white) |
-| [🔍 Resolved Elasticsearch indexing misconfiguration affecting search](https://github.com/OrchardCMS/OrchardCore/pull/18709) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square\&logo=git\&logoColor=white) |
+[![RabbitMQ](https://img.shields.io/badge/Repository-RabbitMQ%20.NET%20Client-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)](https://github.com/rabbitmq/rabbitmq-dotnet-client)
 
----
+| Contribution | Status |
+|---|---|
+| [#2215 — Keep connection open when `channel.close` arrives after dispose](https://github.com/rabbitmq/rabbitmq-dotnet-client/pull/2215) | ![Merged](https://img.shields.io/badge/PR-Merged-success?style=flat-square) |
+| [#2216 — Fix throwing ActivityListener callbacks dropping deliveries and fetches](https://github.com/rabbitmq/rabbitmq-dotnet-client/pull/2216) | ![Merged](https://img.shields.io/badge/PR-Merged-success?style=flat-square) |
+| [#2217 — Channel number reuse while the broker can still send on it](https://github.com/rabbitmq/rabbitmq-dotnet-client/issues/2217) | ![Open](https://img.shields.io/badge/Issue-Open-blue?style=flat-square) |
+
+### .NET Runtime
+
+[![.NET](https://img.shields.io/badge/Repository-.NET%20Runtime-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/dotnet/runtime)
+
+| Contribution | Status |
+|---|---|
+| [#138780 — Exception from ActivityListener.ActivityStopped leaves Activity.Current set](https://github.com/dotnet/runtime/issues/138780) | ![Open](https://img.shields.io/badge/Issue-Open%20%7C%20.NET%2012%20milestone-blue?style=flat-square) |
+
+### Orchard Core
+
+[![Orchard Core](https://img.shields.io/badge/Repository-Orchard%20Core-8957E5?style=flat-square)](https://github.com/OrchardCMS/OrchardCore)
+
+| Contribution | Status |
+|---|---|
+| [#18683 — Normalize input paths in cloud file stores](https://github.com/OrchardCMS/OrchardCore/pull/18683) | ![Merged](https://img.shields.io/badge/PR-Merged-success?style=flat-square) |
+| [#18709 — Fix default search index selection using index name](https://github.com/OrchardCMS/OrchardCore/pull/18709) | ![Merged](https://img.shields.io/badge/PR-Merged-success?style=flat-square) |
+
 
 ## GitHub Stats
 
