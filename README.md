@@ -71,7 +71,7 @@ I enjoy investigating framework-level issues, understanding unfamiliar codebases
 |---|---|
 | [#2215 — Keep connection open when `channel.close` arrives after dispose](https://github.com/rabbitmq/rabbitmq-dotnet-client/pull/2215) | ![Merged](https://img.shields.io/badge/PR-Merged-success?style=flat-square) |
 | [#2216 — Fix throwing ActivityListener callbacks dropping deliveries and fetches](https://github.com/rabbitmq/rabbitmq-dotnet-client/pull/2216) | ![Merged](https://img.shields.io/badge/PR-Merged-success?style=flat-square) |
-| [#2217 — Channel number reuse while the broker can still send on it](https://github.com/rabbitmq/rabbitmq-dotnet-client/issues/2217) | ![Open](https://img.shields.io/badge/Issue-Open-blue?style=flat-square) |
+| [#2217 — Channel number reuse while the broker can still send on it](https://github.com/rabbitmq/rabbitmq-dotnet-client/issues/2217) |![Merged](https://img.shields.io/badge/PR-Merged-success?style=flat-square) |
 
 ### .NET Runtime
 
